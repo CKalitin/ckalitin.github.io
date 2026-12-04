@@ -1,0 +1,708 @@
+{
+ "generated": "2026-12-04",
+ "posts": [
+  {
+   "slug": "applying-accelerating-returns",
+   "date": "2023-09-22",
+   "joke_date": null,
+   "words": 1493,
+   "unfinished": false
+  },
+  {
+   "slug": "nasa-is-fucked",
+   "date": "2023-10-01",
+   "joke_date": null,
+   "words": 2457,
+   "unfinished": false
+  },
+  {
+   "slug": "80-trillion-dollars",
+   "date": "2023-10-11",
+   "joke_date": null,
+   "words": 1060,
+   "unfinished": false
+  },
+  {
+   "slug": "waste-your-vote",
+   "date": "2023-10-17",
+   "joke_date": null,
+   "words": 718,
+   "unfinished": false
+  },
+  {
+   "slug": "art-is-dead",
+   "date": "2023-10-21",
+   "joke_date": null,
+   "words": 583,
+   "unfinished": false
+  },
+  {
+   "slug": "only-make-bets",
+   "date": "2023-12-17",
+   "joke_date": null,
+   "words": 749,
+   "unfinished": false
+  },
+  {
+   "slug": "patriotism-is-required",
+   "date": "2024-01-01",
+   "joke_date": null,
+   "words": 688,
+   "unfinished": false
+  },
+  {
+   "slug": "transition-to-robotaxis",
+   "date": "2024-01-04",
+   "joke_date": "1961-04-12",
+   "words": 4032,
+   "unfinished": true
+  },
+  {
+   "slug": "analysing-neutron-competitively",
+   "date": "2024-01-07",
+   "joke_date": null,
+   "words": 1316,
+   "unfinished": false
+  },
+  {
+   "slug": "smallsats-vs-rideshare",
+   "date": "2024-02-10",
+   "joke_date": null,
+   "words": 2460,
+   "unfinished": false
+  },
+  {
+   "slug": "firefly-vs-rocketlab",
+   "date": "2024-02-16",
+   "joke_date": null,
+   "words": 1136,
+   "unfinished": false
+  },
+  {
+   "slug": "stoke-nova-perfect",
+   "date": "2024-02-26",
+   "joke_date": null,
+   "words": 3025,
+   "unfinished": false
+  },
+  {
+   "slug": "spacex-bandwagon-mission",
+   "date": "2024-04-09",
+   "joke_date": null,
+   "words": 2174,
+   "unfinished": false
+  },
+  {
+   "slug": "overallocation-of-labour",
+   "date": "2024-05-25",
+   "joke_date": null,
+   "words": 995,
+   "unfinished": false
+  },
+  {
+   "slug": "small-sat-constellations",
+   "date": "2024-07-04",
+   "joke_date": null,
+   "words": 1909,
+   "unfinished": false
+  },
+  {
+   "slug": "small-constellation-charts",
+   "date": "2024-07-16",
+   "joke_date": null,
+   "words": 686,
+   "unfinished": false
+  },
+  {
+   "slug": "kos-booster-landing",
+   "date": "2024-07-24",
+   "joke_date": null,
+   "words": 1585,
+   "unfinished": false
+  },
+  {
+   "slug": "extrapolating-demand-firefly",
+   "date": "2024-08-12",
+   "joke_date": null,
+   "words": 2601,
+   "unfinished": false
+  },
+  {
+   "slug": "to-teach-engineering",
+   "date": "2024-09-15",
+   "joke_date": null,
+   "words": 1068,
+   "unfinished": false
+  },
+  {
+   "slug": "should-accumulate-capital",
+   "date": "2024-10-21",
+   "joke_date": null,
+   "words": 2909,
+   "unfinished": false
+  },
+  {
+   "slug": "s-curve-examples",
+   "date": "2024-11-19",
+   "joke_date": null,
+   "words": 2621,
+   "unfinished": false
+  },
+  {
+   "slug": "stoke-cost-model",
+   "date": "2024-11-21",
+   "joke_date": "1990-06-25",
+   "words": 64,
+   "unfinished": true
+  },
+  {
+   "slug": "bare-minimum-engineer",
+   "date": "2024-12-25",
+   "joke_date": "1969-07-20",
+   "words": 1816,
+   "unfinished": true
+  },
+  {
+   "slug": "more-kos-boosters",
+   "date": "2024-12-25",
+   "joke_date": null,
+   "words": 3074,
+   "unfinished": false
+  },
+  {
+   "slug": "esp32-adc-characterization",
+   "date": "2024-12-27",
+   "joke_date": null,
+   "words": 1970,
+   "unfinished": false
+  },
+  {
+   "slug": "scpi-auto-characterization",
+   "date": "2024-12-29",
+   "joke_date": null,
+   "words": 1193,
+   "unfinished": false
+  },
+  {
+   "slug": "com-sat-cost",
+   "date": "2025-01-09",
+   "joke_date": null,
+   "words": 1240,
+   "unfinished": false
+  },
+  {
+   "slug": "launch-architecture-tradeoffs",
+   "date": "2025-01-12",
+   "joke_date": null,
+   "words": 1604,
+   "unfinished": false
+  },
+  {
+   "slug": "fun-comsat-charts",
+   "date": "2025-01-15",
+   "joke_date": null,
+   "words": 371,
+   "unfinished": false
+  },
+  {
+   "slug": "nasa-end-state",
+   "date": "2025-02-12",
+   "joke_date": "1925-02-08",
+   "words": 1110,
+   "unfinished": true
+  },
+  {
+   "slug": "stm32-rcc-register",
+   "date": "2025-03-26",
+   "joke_date": null,
+   "words": 1644,
+   "unfinished": false
+  },
+  {
+   "slug": "low-leverage-university",
+   "date": "2025-04-26",
+   "joke_date": null,
+   "words": 1275,
+   "unfinished": false
+  },
+  {
+   "slug": "useful-intermediary-steps",
+   "date": "2025-04-30",
+   "joke_date": null,
+   "words": 1901,
+   "unfinished": false
+  },
+  {
+   "slug": "jevons-learning-rate",
+   "date": "2025-05-03",
+   "joke_date": null,
+   "words": 2318,
+   "unfinished": false
+  },
+  {
+   "slug": "martian-atmosphere-model",
+   "date": "2025-05-13",
+   "joke_date": null,
+   "words": 3218,
+   "unfinished": false
+  },
+  {
+   "slug": "martian-ballistic-coefficient",
+   "date": "2025-05-13",
+   "joke_date": null,
+   "words": 241,
+   "unfinished": true
+  },
+  {
+   "slug": "christopher-kalitin-portfolio",
+   "date": "2025-05-29",
+   "joke_date": null,
+   "words": 25,
+   "unfinished": false
+  },
+  {
+   "slug": "impulse-master-plan",
+   "date": "2025-06-02",
+   "joke_date": null,
+   "words": 2420,
+   "unfinished": false
+  },
+  {
+   "slug": "planet-labs-charts",
+   "date": "2025-06-08",
+   "joke_date": null,
+   "words": 1749,
+   "unfinished": false
+  },
+  {
+   "slug": "space-industry-charts",
+   "date": "2025-06-08",
+   "joke_date": null,
+   "words": 1929,
+   "unfinished": false
+  },
+  {
+   "slug": "highest-leverage-work",
+   "date": "2025-06-11",
+   "joke_date": null,
+   "words": 597,
+   "unfinished": true
+  },
+  {
+   "slug": "ubc-solar-mistakes",
+   "date": "2025-06-16",
+   "joke_date": null,
+   "words": 3182,
+   "unfinished": false
+  },
+  {
+   "slug": "ubc-fsgp-2025",
+   "date": "2025-07-07",
+   "joke_date": null,
+   "words": 5217,
+   "unfinished": true
+  },
+  {
+   "slug": "canada-space-industry",
+   "date": "2025-07-08",
+   "joke_date": null,
+   "words": 2820,
+   "unfinished": false
+  },
+  {
+   "slug": "fsgp-team-insights",
+   "date": "2025-07-09",
+   "joke_date": null,
+   "words": 4562,
+   "unfinished": true
+  },
+  {
+   "slug": "most-prolific-modules",
+   "date": "2025-07-11",
+   "joke_date": null,
+   "words": 1451,
+   "unfinished": false
+  },
+  {
+   "slug": "motor-hall-sensors",
+   "date": "2025-07-18",
+   "joke_date": null,
+   "words": 863,
+   "unfinished": false
+  },
+  {
+   "slug": "latent-first-principles",
+   "date": "2025-07-28",
+   "joke_date": null,
+   "words": 1523,
+   "unfinished": false
+  },
+  {
+   "slug": "polar-mars-sim",
+   "date": "2025-07-29",
+   "joke_date": null,
+   "words": 1074,
+   "unfinished": false
+  },
+  {
+   "slug": "energy-substrate-conversions",
+   "date": "2025-08-01",
+   "joke_date": null,
+   "words": 673,
+   "unfinished": true
+  },
+  {
+   "slug": "optimal-lunar-atmosphere",
+   "date": "2025-08-11",
+   "joke_date": null,
+   "words": 1280,
+   "unfinished": false
+  },
+  {
+   "slug": "rdw-financial-analysis",
+   "date": "2025-09-08",
+   "joke_date": null,
+   "words": 0,
+   "unfinished": true
+  },
+  {
+   "slug": "what-redwire-does",
+   "date": "2025-09-08",
+   "joke_date": null,
+   "words": 1146,
+   "unfinished": true
+  },
+  {
+   "slug": "root-cause-analysis",
+   "date": "2025-09-13",
+   "joke_date": null,
+   "words": 510,
+   "unfinished": true
+  },
+  {
+   "slug": "made-reflow-oven",
+   "date": "2025-09-14",
+   "joke_date": null,
+   "words": 1404,
+   "unfinished": false
+  },
+  {
+   "slug": "you-do-everything",
+   "date": "2025-09-27",
+   "joke_date": null,
+   "words": 1083,
+   "unfinished": false
+  },
+  {
+   "slug": "must-be-beautiful",
+   "date": "2025-09-29",
+   "joke_date": null,
+   "words": 1227,
+   "unfinished": false
+  },
+  {
+   "slug": "analog-bms-project",
+   "date": "2025-10-05",
+   "joke_date": null,
+   "words": 3184,
+   "unfinished": false
+  },
+  {
+   "slug": "managing-technical-teams",
+   "date": "2025-10-13",
+   "joke_date": null,
+   "words": 2182,
+   "unfinished": false
+  },
+  {
+   "slug": "rewired-240v-kiln",
+   "date": "2025-11-19",
+   "joke_date": null,
+   "words": 1050,
+   "unfinished": false
+  },
+  {
+   "slug": "falcon-9-cadence",
+   "date": "2025-12-26",
+   "joke_date": null,
+   "words": 1479,
+   "unfinished": false
+  },
+  {
+   "slug": "solar-integration-draft",
+   "date": "2026-01-26",
+   "joke_date": null,
+   "words": 1633,
+   "unfinished": true
+  },
+  {
+   "slug": "supersyncronous-transfer-orbits",
+   "date": "2026-01-29",
+   "joke_date": null,
+   "words": 1815,
+   "unfinished": false
+  },
+  {
+   "slug": "circuit-analysis-useful",
+   "date": "2026-02-09",
+   "joke_date": null,
+   "words": 1855,
+   "unfinished": false
+  },
+  {
+   "slug": "solar-project-insights",
+   "date": "2026-03-11",
+   "joke_date": null,
+   "words": 2576,
+   "unfinished": false
+  },
+  {
+   "slug": "terraform-electrolyzer-modelling",
+   "date": "2026-03-23",
+   "joke_date": null,
+   "words": 2420,
+   "unfinished": false
+  },
+  {
+   "slug": "terraform-commodity-prices",
+   "date": "2026-04-05",
+   "joke_date": null,
+   "words": 1524,
+   "unfinished": false
+  },
+  {
+   "slug": "terraform-solar-costs",
+   "date": "2026-04-07",
+   "joke_date": null,
+   "words": 2635,
+   "unfinished": false
+  },
+  {
+   "slug": "students-trusting-teachers",
+   "date": "2026-04-24",
+   "joke_date": null,
+   "words": 1432,
+   "unfinished": false
+  },
+  {
+   "slug": "v2-combat-effectivemess",
+   "date": "2026-05-25",
+   "joke_date": null,
+   "words": 1919,
+   "unfinished": false
+  },
+  {
+   "slug": "end-state-optimization",
+   "date": "2026-06-13",
+   "joke_date": null,
+   "words": 950,
+   "unfinished": false
+  },
+  {
+   "slug": "battery-hydro-grids",
+   "date": "2026-06-20",
+   "joke_date": null,
+   "words": 3178,
+   "unfinished": false
+  },
+  {
+   "slug": "reflect-orbital-math",
+   "date": "2026-06-28",
+   "joke_date": null,
+   "words": 2776,
+   "unfinished": false
+  },
+  {
+   "slug": "polar-mars-transfer",
+   "date": "2026-09-01",
+   "joke_date": null,
+   "words": 1503,
+   "unfinished": false
+  },
+  {
+   "slug": "starlink-modelling",
+   "date": "2026-09-06",
+   "joke_date": null,
+   "words": 5223,
+   "unfinished": false
+  },
+  {
+   "slug": "ast-internalized-launch",
+   "date": "2026-11-13",
+   "joke_date": null,
+   "words": 3042,
+   "unfinished": false
+  },
+  {
+   "slug": "sphinx-test-stand-fbd",
+   "date": "2026-11-19",
+   "joke_date": null,
+   "words": 3165,
+   "unfinished": false
+  },
+  {
+   "slug": "unlocking-ai-productivity",
+   "date": "2026-12-03",
+   "joke_date": null,
+   "words": 1698,
+   "unfinished": false
+  }
+ ],
+ "drafts": {
+  "first_draft_created": "2026-06-07",
+  "backups_since": "2026-11-23",
+  "last_backup": "2026-12-03",
+  "daily": [
+   {
+    "date": "2026-06-13",
+    "in_folder": 949,
+    "written": 949,
+    "drafts": 1
+   },
+   {
+    "date": "2026-06-19",
+    "in_folder": 1192,
+    "written": 1192,
+    "drafts": 2
+   },
+   {
+    "date": "2026-06-20",
+    "in_folder": 3765,
+    "written": 3765,
+    "drafts": 3
+   },
+   {
+    "date": "2026-06-27",
+    "in_folder": 3776,
+    "written": 3776,
+    "drafts": 4
+   },
+   {
+    "date": "2026-06-28",
+    "in_folder": 4125,
+    "written": 4125,
+    "drafts": 5
+   },
+   {
+    "date": "2026-07-01",
+    "in_folder": 4314,
+    "written": 4314,
+    "drafts": 6
+   },
+   {
+    "date": "2026-07-04",
+    "in_folder": 4414,
+    "written": 4414,
+    "drafts": 7
+   },
+   {
+    "date": "2026-07-14",
+    "in_folder": 6562,
+    "written": 6562,
+    "drafts": 8
+   },
+   {
+    "date": "2026-07-31",
+    "in_folder": 6596,
+    "written": 6596,
+    "drafts": 9
+   },
+   {
+    "date": "2026-08-09",
+    "in_folder": 7017,
+    "written": 7017,
+    "drafts": 11
+   },
+   {
+    "date": "2026-08-28",
+    "in_folder": 8301,
+    "written": 8301,
+    "drafts": 12
+   },
+   {
+    "date": "2026-08-29",
+    "in_folder": 13516,
+    "written": 13516,
+    "drafts": 13
+   },
+   {
+    "date": "2026-09-17",
+    "in_folder": 14487,
+    "written": 14487,
+    "drafts": 14
+   },
+   {
+    "date": "2026-09-21",
+    "in_folder": 14719,
+    "written": 14719,
+    "drafts": 15
+   },
+   {
+    "date": "2026-10-07",
+    "in_folder": 14837,
+    "written": 14837,
+    "drafts": 16
+   },
+   {
+    "date": "2026-11-13",
+    "in_folder": 18998,
+    "written": 18998,
+    "drafts": 17
+   },
+   {
+    "date": "2026-11-23",
+    "in_folder": 18998,
+    "written": 18998,
+    "drafts": 17
+   },
+   {
+    "date": "2026-11-24",
+    "in_folder": 19002,
+    "written": 19002,
+    "drafts": 18
+   },
+   {
+    "date": "2026-11-25",
+    "in_folder": 19002,
+    "written": 19002,
+    "drafts": 18
+   },
+   {
+    "date": "2026-11-26",
+    "in_folder": 19024,
+    "written": 19024,
+    "drafts": 18
+   },
+   {
+    "date": "2026-11-27",
+    "in_folder": 19024,
+    "written": 19024,
+    "drafts": 18
+   },
+   {
+    "date": "2026-11-29",
+    "in_folder": 19024,
+    "written": 19024,
+    "drafts": 18
+   },
+   {
+    "date": "2026-12-01",
+    "in_folder": 19024,
+    "written": 19024,
+    "drafts": 18
+   },
+   {
+    "date": "2026-12-02",
+    "in_folder": 19024,
+    "written": 19024,
+    "drafts": 18
+   },
+   {
+    "date": "2026-12-03",
+    "in_folder": 21968,
+    "written": 22435,
+    "drafts": 19
+   }
+  ]
+ }
+}

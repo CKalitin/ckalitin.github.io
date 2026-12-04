@@ -1,0 +1,100 @@
+---
+// Data and PNGs come from scripts/charts/ (extract.py -> blog-stats.json -> plot.py); see extract.py.
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { formatDateFull, getSlug } from '../lib/posts';
+import stats from '../../scripts/charts/blog-stats.json';
+
+const posts = stats.posts;
+const drafts = stats.drafts;
+const n = (v: number) => v.toLocaleString('en-US');
+const fmt = (s: string) => formatDateFull(new Date(s + 'T00:00:00Z'));
+const wordsPublished = posts.reduce((sum, p) => sum + p.words, 0);
+const wordsDrafted = drafts.daily[drafts.daily.length - 1].written;
+const unfinished = posts.filter((p) => p.unfinished).length;
+const jokeDated = posts.filter((p) => p.joke_date);
+const titles = new Map((await getCollection('posts')).map((p) => [getSlug(p.id), p.data.title]));
+
+const charts = [
+  { file: 'words-published', alt: 'Cumulative words published on this blog over time', caption: '' },
+  { file: 'posts-per-quarter', alt: 'Number of posts published each quarter', caption: `Posts per quarter. Hatched: published unfinished, the ${unfinished} posts in the Drafts column.` },
+  { file: 'words-per-quarter', alt: 'Words published each quarter', caption: '' },
+  { file: 'words-per-post', alt: 'Length of each post over time with a rolling median', caption: 'Length of each post, with the median of the last nine.' },
+  { file: 'days-between-posts', alt: 'Days between consecutive posts over time', caption: '' },
+  { file: 'drafted-vs-published', alt: 'Cumulative words drafted in Obsidian compared with words published since June 2026', caption: `Words written in blog drafts vs words published, since the earliest draft in my Obsidian vault (${fmt(drafts.first_draft_created)}).` },
+];
+---
+<BaseLayout title="Beautiful Charts — Christopher Kalitin Blog" description="Words published, words drafted and posts released on this blog over time.">
+  <main>
+    <div class="page-content post-body charts-page">
+      <h1>Beautiful Charts</h1>
+      <p class="charts-stats">
+        {n(wordsPublished)} words published<span class="sep"> · </span>{posts.length} posts<span class="sep"> · </span>{n(wordsDrafted)} words drafted since {fmt(drafts.first_draft_created)}
+      </p>
+
+      {charts.map((c) => (
+        <figure class="fig fig-wide" style="--fig-pct: 140%">
+          <img src={`/assets/images/charts/${c.file}.png`} alt={c.alt} width="1500" height="840" loading="lazy" />
+          {c.caption && <figcaption>{c.caption}</figcaption>}
+        </figure>
+      ))}
+
+      <div class="charts-notes">
+        <p>Notes</p>
+        <ul>
+          <li>Words are counted the same way as the word count under each post's title.</li>
+          <li>
+            {jokeDated.length} posts carry joke dates, so they're plotted on the day their file was first added to this blog's git history:
+            {jokeDated.map((p, i) => (
+              <>
+                <a href={`/posts/${p.slug}/`}>{titles.get(p.slug) ?? p.slug}</a> ({p.joke_date} → {p.date}){i < jokeDated.length - 1 ? ', ' : '.'}
+              </>
+            ))}
+          </li>
+          <li>
+            Drafts are the Markdown files in the blog-drafts folder of my Obsidian vault. The earliest was started {fmt(drafts.first_draft_created)}; anything drafted elsewhere isn't counted.
+            The vault has been backed up to git only since {fmt(drafts.backups_since)}. Before that, each draft's words are placed on the day it was last edited, so the line shows when drafts were finished rather than how they grew, and drafts deleted before then are missing.
+          </li>
+          <li>Data as of {fmt(stats.generated)}.</li>
+        </ul>
+      </div>
+    </div>
+  </main>
+</BaseLayout>
+
+<style>
+  .charts-page {
+    padding: 32px 0 80px;
+  }
+  .charts-page h1 {
+    font-size: var(--fs-post-title);
+    margin: 0 0 10px;
+  }
+  .charts-stats {
+    font-family: var(--font-mono);
+    font-size: var(--fs-byline);
+    color: var(--muted);
+    border-bottom: 1px solid var(--hairline-2);
+    padding-bottom: 20px;
+    margin-bottom: 24px;
+  }
+  .charts-stats .sep {
+    color: var(--muted-3);
+  }
+  .charts-notes {
+    font-size: var(--fs-caption);
+    color: var(--muted);
+    border-top: 1px solid var(--hairline-2);
+    padding-top: 16px;
+  }
+  .charts-notes p {
+    font-family: var(--font-mono);
+    font-size: var(--fs-mono-md);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin: 0 0 8px;
+  }
+  .charts-notes li {
+    margin-bottom: 6px;
+  }
+</style>
