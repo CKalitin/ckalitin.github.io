@@ -1,15 +1,17 @@
 ---
 title: Unlocking AI Productivity Through Deleting Non-Value Adding Steps
 date: '2026-12-03'
+redirectFrom:
+  - /posts/ai-productivity-non-value-adding/
 tags:
   - Ideas
-image: /assets/images/ai-productivity-non-value-adding/claude_battery_pack_render.png
+image: /assets/images/unlocking-ai-productivity/claude_battery_pack_render.png
 ---
 
 Another entry in the diary of an aspirational polymath.
 # **The Claude Battery Pack**
 
-![Image](/assets/images/ai-productivity-non-value-adding/claude_battery_pack_render.png)
+![Image](/assets/images/unlocking-ai-productivity/claude_battery_pack_render.png)
 *Soon, saying "Claude designed battery pack" will be as silly as saying "CAD designed battery pack."*
 
 Over the past two weeks I have [designed a 2.7 kWh 600 A battery pack with Claude](https://x.com/CKalitin/status/2125026524575498490?a=bnQnXqGOk0W2Ku1p00s&s=20), and when the components arrive I will assemble it in a single evening.
@@ -29,7 +31,7 @@ This is in contrast to non-value-adding steps. These are usually scaffolding aro
 
 At this point it's important to note that the framework of value-adding steps is meant for analysis of production, not of markets. Your laptop is much more valuable *to you* in your hands than at the end of a production line. However, the laptop *itself* is equally valuable in both states. An additional example is that when you buy a can of Coke you don't care if it took 319 days of shipping for it to arrive on the shelf - that step doesn't increase the value of the can at all. *(The Origins of Efficiency Footnote 456: Böhm-Bawerk (Capital and Interest, 1890, p. 90))*
 
-![Image](/assets/images/ai-productivity-non-value-adding/lead_time_breakdown.png)
+![Image](/assets/images/unlocking-ai-productivity/lead_time_breakdown.png)
 *[Claude Artifact website link](https://claude.ai/artifact/YWBn964BnDVJKUuALKMcXd) - [Claude artifact zip archive](/assets/value-adding-time-claude-battery-pack.zip).*
 
 I had Claude do an analysis of the percentage of time each of the elements of the battery pack goes through value-adding steps. The results above show us that nearly every part is below a 1% [value-adding time fraction](https://x.com/CKalitin/status/2128645725546573935?a=VcyWP2AvGf7T3mluHmo&s=20). Note that these are for the Claude-designed parts that we need to get specially manufactured, not off-the-shelf parts like the inverter or battery cells.
@@ -37,9 +39,9 @@ I had Claude do an analysis of the percentage of time each of the elements of th
 # **Unlocking AI Productivity Comes From Reconfiguring How Work Is Done**
 
 
-![Image](/assets/images/ai-productivity-non-value-adding/bms_hero.jpg)
-![Image](/assets/images/ai-productivity-non-value-adding/led_hero.jpg)
-![Image](/assets/images/ai-productivity-non-value-adding/flex_hero.jpg)
+![Image](/assets/images/unlocking-ai-productivity/bms_hero.jpg)
+![Image](/assets/images/unlocking-ai-productivity/led_hero.jpg)
+![Image](/assets/images/unlocking-ai-productivity/flex_hero.jpg)
 *The three PCBs that make up the Claude Battery Pack.*
 
 The most egregious example of low value-adding time fraction is the PCBs in the battery pack, where the majority of the time is spent waiting for components to arrive for assembly to begin. I got quotes for the PCBs from PCBWay, NextPCB, and JLCPCB. All three of them require >3 weeks to manufacture and assemble the PCBs, with some taking up to 5 weeks.
@@ -79,7 +81,7 @@ Efficiency unlocks are present throughout the entire economy, and it will take a
 
 For example, this battery pack likely would not have been possible without [Send Cut Send](https://x.com/CKalitin/status/2125026524575498490?a=ehk3FfmlpwUbTk_h828&s=20). If I had to have Claude coordinate manufacturing the metal components of this battery pack with individual machine shops or China, it would have taken far longer and I would not have had accurate cost estimates. Thus Send Cut Send unlocked AI productivity without that being their primary goal! Send Cut Send coupled unlocking efficiency in the economy with a business model that allows them to sustainably self-fund growth ([until an accelerated pace was required](https://sendcutsend.com/blog/sendcutsend-is-building-americas-anything-factory-with-1b-commitment-to-u-s-manufacturing/)) and save engineers time (which, again, is expensive!).
 
-![Image](/assets/images/ai-productivity-non-value-adding/value_adding_vs_lead_time.png)
+![Image](/assets/images/unlocking-ai-productivity/value_adding_vs_lead_time.png)
 *Another beautiful Claude chart. Note that PCBs have a higher value-adding time fraction than Send Cut Send parts because of the chemical steps of PCB manufacturing taking ~10 hours. If you want to solve this, increase all these percentages to as close to 100% as you can manage.*
 
 If you want to solve the problems that will unlock AI productivity in the future, pick any production sector that has high lead time and low value-added time fraction and move it to the left or bottom-left of the chart above. Either decrease lead time or, even better, decrease the total amount of time that it takes to make it.
