@@ -200,7 +200,7 @@ def drafted_vs_published(posts, drafts, today, source):
     ax.plot(px[1:-1], py[1:-1], "o", ms=3.5, color=PUBLISHED)
     top = max(dy[-1], py[-1]) * 1.15
     ax.axvspan(backups, today, color="#7F8C8D", alpha=0.10, lw=0)
-    ax.text(backups - dt.timedelta(days=2), top * 0.97, "hourly vault\nbackups →", ha="right", va="top", fontsize=9, color=MUTED)
+    ax.text(backups - dt.timedelta(days=2), top * 0.97, "vault backed up\nto git →", ha="right", va="top", fontsize=9, color=MUTED)
     ax.text(start + dt.timedelta(days=3), top * 0.97, "← drafts placed at their last edit", ha="left", va="top", fontsize=9, color=MUTED)
     ax.set(title="Words Drafted and Published vs Time", ylabel="Words (cumulative since first draft)",
            xlim=(start, today), ylim=(0, top))
