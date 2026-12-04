@@ -78,6 +78,8 @@ Renders at the image's own natural pixel size, scaled down (never up) if it's wi
 ```
 Two or more images in a row (with or without captions, with or without a blank line between them) automatically become a horizontal-scroll gallery. A single standalone image just renders normally.
 
+**Spacing after images:** every image and gallery automatically gets about one blank line of extra space below it (and below its caption) before the next paragraph, so captions don't look attached to the following text. Don't add `<br>` or empty lines in the markdown to fake this — it's set once in `src/styles/post.css` (`.post-body .fig` and `.post-body .gallery`, `48px` bottom margin).
+
 Where images live: `public/assets/images/<slug>/...` — reference them in markdown as `/assets/images/<slug>/filename.png` (root-relative).
 
 ## Appearances page

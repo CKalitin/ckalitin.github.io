@@ -178,8 +178,10 @@
    derives both dimensions from the image's real aspect ratio and picks
    whichever cap is more restrictive, rather than two independent fixed
    dimensions fighting each other. */
+/* Extra space below (about one blank line more than a paragraph gap) so a
+   caption reads as belonging to its image, not to the paragraph after it. */
 .post-body .fig {
-  margin: 24px auto;
+  margin: 24px auto 48px;
   max-width: 100%;
 }
 
@@ -241,7 +243,7 @@
   gap: 16px;
   overflow-x: auto;
   padding-bottom: 8px;
-  margin: 24px 0 32px;
+  margin: 24px 0 48px;
 }
 
 /* Items are sized by a shared height and take their natural width from
