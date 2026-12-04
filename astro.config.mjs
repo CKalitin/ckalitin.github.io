@@ -2,12 +2,14 @@ import { defineConfig } from 'astro/config';
 import remarkMath from 'remark-math';
 import rehypeKatex from 'rehype-katex';
 import rehypeRaw from 'rehype-raw';
+import sitemap from '@astrojs/sitemap';
 import rehypeFigures from './src/lib/rehype-figures.mjs';
 import rehypeExternalLinks from './src/lib/rehype-external-links.mjs';
 
 export default defineConfig({
   site: 'https://ckalitin.com',
   trailingSlash: 'ignore',
+  integrations: [sitemap()],
   markdown: {
     remarkPlugins: [remarkMath],
     // Astro only resolves raw inline HTML (<i>, <a href>, etc.) into real

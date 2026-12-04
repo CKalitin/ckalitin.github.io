@@ -12,6 +12,7 @@
     "pdf:install": "playwright install chromium"
   },
   "dependencies": {
+    "@astrojs/sitemap": "^3.7.7",
     "astro": "^5.1.0",
     "gray-matter": "^4.0.3",
     "katex": "^0.16.11",
