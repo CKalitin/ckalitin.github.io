@@ -37,9 +37,9 @@ I had Claude do an analysis of the percentage of time each of the elements of th
 # **Unlocking AI Productivity Comes From Reconfiguring How Work Is Done**
 
 
-![Image](https://raw.githubusercontent.com/CKalitin/claude-battery-pack/master/lanes/pcb/renders/hero/bms_hero.jpg)
-![Image](https://raw.githubusercontent.com/CKalitin/claude-battery-pack/master/lanes/pcb/renders/hero/led_hero.jpg)
-![Image](https://raw.githubusercontent.com/CKalitin/claude-battery-pack/master/lanes/pcb/renders/hero/flex_hero.jpg)
+![Image](/assets/images/ai-productivity-non-value-adding/bms_hero.jpg)
+![Image](/assets/images/ai-productivity-non-value-adding/led_hero.jpg)
+![Image](/assets/images/ai-productivity-non-value-adding/flex_hero.jpg)
 *The three PCBs that make up the Claude Battery Pack.*
 
 The most egregious example of low value-adding time fraction is the PCBs in the battery pack, where the majority of the time is spent waiting for components to arrive for assembly to begin. I got quotes for the PCBs from PCBWay, NextPCB, and JLCPCB. All three of them require >3 weeks to manufacture and assemble the PCBs, with some taking up to 5 weeks.
