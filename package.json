@@ -5,10 +5,10 @@
   "private": true,
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "astro build && node scripts/github-redirect-stubs.mjs",
     "preview": "astro preview",
     "migrate": "node scripts/migrate-posts.mjs",
-    "pdf": "node scripts/export-pdf.mjs",
+    "pdf": "node -e \"process.exit(process.env.GITHUB_ACTIONS==='true'?0:1)\" || node scripts/export-pdf.mjs",
     "pdf:install": "playwright install chromium"
   },
   "dependencies": {

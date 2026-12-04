@@ -6,7 +6,7 @@ import rehypeFigures from './src/lib/rehype-figures.mjs';
 import rehypeExternalLinks from './src/lib/rehype-external-links.mjs';
 
 export default defineConfig({
-  site: 'https://ckalitin.github.io',
+  site: 'https://ckalitin.com',
   trailingSlash: 'ignore',
   markdown: {
     remarkPlugins: [remarkMath],
