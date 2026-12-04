@@ -175,7 +175,7 @@ function processChildren(children) {
         // is what actually makes the images bigger on screen.
         const pct = Math.max(0, ...collected.map((f) => (f.data && f.data.figPct) || 0));
         const wide = pct > 100;
-        out.push({
+        const gallery = {
           type: 'element',
           tagName: 'div',
           properties: {
@@ -183,7 +183,24 @@ function processChildren(children) {
             style: pct ? `--fig-pct: ${pct}%; --fig-scale: ${pct / 100}` : undefined,
           },
           children: collected,
-        });
+        };
+        // A caption typed under a row of images ("![a]\n![b]\n![c]\n*caption*") lands on the LAST image
+        // only. If no other image in the row has its own caption, it describes the whole row: lift it out of
+        // the scroller and show it on its own line under the gallery.
+        const capOf = (f) => f.children.find((c) => c.tagName === 'figcaption');
+        const last = collected[collected.length - 1];
+        const lastCap = capOf(last);
+        if (lastCap && collected.slice(0, -1).every((f) => !capOf(f))) {
+          last.children = last.children.filter((c) => c !== lastCap);
+          out.push({
+            type: 'element',
+            tagName: 'figure',
+            properties: { className: ['gallery-figure'] },
+            children: [gallery, { ...lastCap, properties: { className: ['gallery-caption'] } }],
+          });
+        } else {
+          out.push(gallery);
+        }
       } else {
         out.push(collected[0]);
       }
