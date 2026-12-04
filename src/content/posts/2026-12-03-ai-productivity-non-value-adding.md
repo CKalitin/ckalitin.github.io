@@ -1,5 +1,5 @@
 ---
-title: Unlock AI Productivity Through Deleting Non-Value Adding Steps
+title: Unlocking AI Productivity Through Deleting Non-Value Adding Steps
 date: '2026-12-03'
 tags:
   - Ideas
