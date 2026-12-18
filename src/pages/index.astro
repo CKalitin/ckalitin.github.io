@@ -5,6 +5,7 @@ import { groupByTag, postUrl, formatDateLines } from '../lib/posts';
 
 const allPosts = await getCollection('posts');
 const groups = groupByTag(allPosts);
+const hasReports = (await getCollection('reports')).length > 0;
 
 const gridData = groups.map(({ tag, posts }) => ({
   tag,
@@ -38,6 +39,7 @@ const gridData = groups.map(({ tag, posts }) => ({
       <div class="all-posts-link">
         <a href="/chronological/">all posts, chronologically</a>
         <a href="/charts/">beautiful charts</a>
+        {hasReports && <a href="/claude/">reports by Claude</a>}
       </div>
     </div>
   </main>

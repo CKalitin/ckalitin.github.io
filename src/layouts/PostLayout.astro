@@ -9,8 +9,9 @@ interface Props {
   body: string;
   image?: string;
   id: string;
+  report?: { pdf: string; pages: number }; // a report by Claude (src/pages/claude)
 }
-const { title, date, body, image, id } = Astro.props;
+const { title, date, body, image, id, report } = Astro.props;
 const wordCount = countWords(body ?? '');
 const slug = getSlug(id);
 const dateLabel = formatDateFull(date);
@@ -20,12 +21,12 @@ const dateLabel = formatDateFull(date);
     <a href="/" class="post-home-link">Christopher Kalitin Blog</a>
     <h1 class="post-title">{title}</h1>
     <div class="post-byline">
-      {dateLabel}<span class="sep"> - </span>{wordCount} words
-      <div class="print-only post-print-source">Christopher Kalitin Blog ({Astro.site}posts/{slug}/)</div>
+      {dateLabel}<span class="sep"> - </span>{report ? <>{report.pages} {report.pages === 1 ? 'page' : 'pages'}<span class="sep"> - </span><a href="/claude/">written by Claude</a><span class="sep"> - </span><a href={report.pdf}>Download PDF</a></> : <>{wordCount} words</>}
+      <div class="print-only post-print-source">Christopher Kalitin Blog ({Astro.site}{report ? 'claude' : 'posts'}/{slug}/)</div>
     </div>
     <div class="post-body">
       <slot />
     </div>
-    <a class="pdf-download no-print" href={`/pdfs/${slug}.pdf`}>Download PDF</a>
+    <a class="pdf-download no-print" href={report ? report.pdf : `/pdfs/${slug}.pdf`}>Download PDF</a>
   </article>
 </BaseLayout>
